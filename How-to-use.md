@@ -13,9 +13,9 @@ Then proceed to press "Change" on the right side of "game settings". Then you sh
 select Team fortress 2 or Counter-Strike Global offensive. After you have chosen what game you want to record you can do launch options for the game, for an example -novid (removes the intro in both games) -Console (Starts the game with the developer console) -windowed (puts the game in windowed and not fullscreen) -noborder (removes the borders around the window) -w 1920 -h 1080 (makes the game 1080p, w stands for with and h stands for height) -dxlevel 98 (chooses what DirectX level to use).
 
 After that you can choose Custom options from your custom folder (in csgo folders or tf2 folders), then you should add the following commands:
-For tf2: engine_no_focus_sleep 0; r_cleardecals; snd_soundmixer Default_Mix; demo_resume; gameui_hide
-For cs-go_engine_no_focus_sleep 0; cl_draw_only_deathnotices 1; r_cleardecals; demo_resume; gameui_hide
-I recomend doing separate users for both games.
+* For tf2: engine_no_focus_sleep 0; r_cleardecals; snd_soundmixer Default_Mix; demo_resume; gameui_hide
+* For cs-go: engine_no_focus_sleep 0; cl_draw_only_deathnotices 1; r_cleardecals; demo_resume; gameui_hide
+* I recomend doing separate users for both games.
 
 After that, you can add commands to be run after you stop recording, for an example quit (quits the game).
 
