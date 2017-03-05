@@ -1,4 +1,3 @@
-# Known bugs!
 
 Luckily At the moment we are have only found one bug.
 
