@@ -1,2 +1,2 @@
 The program was made to ease content creators workflow when using TGA files.
-So instead of having to use a program after you've recorded the TGA files and then compile them with something like VirtualDub wich would take twice the time than now! Now you can record the once and only need to wait for that clip once!
+So instead of having to use a program after you've recorded the TGA files and then compile them with something like VirtualDub wich would take twice the time than with AviRecorder! Now you can record the gameplay and get the raw Avi file atonce!
