@@ -4,6 +4,5 @@ In this wiki, you can read about the AviRecorder by Aron.
 
 ## You can read about:
 * https://github.com/AronParker/AviRecorder/wiki/How-to-use[How to use]
-* https://github.com/AronParker/AviRecorder/wiki/Known-bugs![Known bugs!]
 * https://github.com/AronParker/AviRecorder/wiki/Why-the-program-was-made[Why it was made]
 * https://github.com/AronParker/AviRecorder/wiki/Credits[Credits]
